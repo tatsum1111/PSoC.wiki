@@ -5,6 +5,6 @@
 [9axis.zip](https://github.com/user-attachments/files/26487212/9axis.zip)  
 
 
-*This is an AD converter and a program that uses it to adjust the brightness of an LED according to the change in the value of a variable resistor. 
+* This is an AD converter and a program that uses it to adjust the brightness of an LED according to the change in the value of a variable resistor. 
 [analog_res.zip](https://github.com/user-attachments/files/26487236/analog_res.zip)  
 [ADconversion.zip](https://github.com/user-attachments/files/26487237/ADconversion.zip)  
